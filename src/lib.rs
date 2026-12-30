@@ -4,3 +4,8 @@
 //! colored by thresholds, rendered as "+<ms> ms" text next to the vanilla bar
 //! in the player list. List-attach seams land in the next slice.
 pub mod ping;
+
+pub struct Mod;
+
+#[mod_api::horizon_mod]
+impl mod_api::Hooks for Mod {}

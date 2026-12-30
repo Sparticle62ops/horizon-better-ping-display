@@ -1,0 +1,12 @@
+id = "better_ping_display"
+name = "Better Ping Display"
+version = "0.1.0"
+description = """Slice 1 of a Horizon port of Better Ping Display (MIT): the ping model 1:1, a smoothed ping value per player colored by thresholds and rendered as "+<ms> ms" text next to the vanilla bar in the player list. The player-list attach seams land in the next slice."""
+authors = ["sparticle"]
+license = "MIT"
+api = "0.2"
+side = "client"
+[native]
+game = "26.4.1"
+horizon = "66610a21ef0f07dd79a9c333f58d96a10c3b4186"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
