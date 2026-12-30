@@ -5,6 +5,7 @@
 //! in the player list. List-attach seams land in the next slice.
 pub mod ping;
 
+#[derive(Default)]
 pub struct Mod;
 
 #[mod_api::horizon_mod]
