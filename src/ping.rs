@@ -2,7 +2,7 @@
 //! coloring and the text form.
 use std::collections::VecDeque;
 
-#[derive(Clone, Copy, Debug, PartialEq)]
+#[derive(Clone, Debug, PartialEq)]
 pub struct Settings {
     /// Upstream "accuratePingDisplay" — show exact ping instead of bars only.
     pub accurate: bool,
